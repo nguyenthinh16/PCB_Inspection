@@ -1,0 +1,7 @@
+preset,mode,good_boards,false_alarm_FAIL,review,defective_boards,defect_flagged,MISSING_F1,EXTRA_F1,WRONG_TYPE_F1,WRONG_POSITION_F1
+good,homography,216,0.361,0.102,864,0.998,0.643,0.822,0.791,0.984
+good,no_alignment,216,1.0,0.0,864,1.0,0.022,0.041,0.034,0.014
+poor,homography,216,0.968,0.019,864,1.0,0.182,0.407,0.305,0.813
+poor,no_alignment,216,1.0,0.0,864,1.0,0.019,0.047,0.032,0.012
+typical,homography,216,0.764,0.157,864,1.0,0.367,0.592,0.479,0.935
+typical,no_alignment,216,1.0,0.0,864,1.0,0.02,0.043,0.036,0.016

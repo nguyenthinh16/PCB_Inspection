@@ -1,0 +1,10 @@
+level,method,n,success_rate_%,mean_err_px,median_err_px,p95_err_px,max_err_px,mean_inliers
+mild,No alignment,30,100.0,82.36,80.14,115.87,220.07,0.0
+mild,ORB,30,100.0,0.44,0.41,0.68,1.8,945.87
+mild,SIFT,30,100.0,0.1,0.1,0.17,0.45,1157.6
+medium,No alignment,30,100.0,106.17,110.33,144.94,314.47,0.0
+medium,ORB,30,100.0,0.45,0.42,0.7,2.74,824.63
+medium,SIFT,30,100.0,0.13,0.12,0.21,0.33,1083.77
+strong,No alignment,30,100.0,191.91,195.02,249.09,539.75,0.0
+strong,ORB,30,100.0,0.69,0.58,1.54,5.44,492.63
+strong,SIFT,30,100.0,0.27,0.25,0.45,1.27,747.7

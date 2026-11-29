@@ -1,0 +1,27 @@
+{
+ "01_good_rot45": [],
+ "02_missing": [
+  [
+   "MISSING",
+   "C2"
+  ]
+ ],
+ "03_extra": [
+  [
+   "EXTRA",
+   null
+  ]
+ ],
+ "04_wrong_type": [
+  [
+   "WRONG_TYPE",
+   "C6"
+  ]
+ ],
+ "05_wrong_position": [
+  [
+   "WRONG_POSITION",
+   "R15"
+  ]
+ ]
+}

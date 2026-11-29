@@ -1,0 +1,19 @@
+Resistor
+Capacitor
+Inductor
+Crystal / Oscillator
+LED
+Diode
+Transistor
+IC
+Regulator
+Fuse
+Button
+Switch
+Relay
+Buzzer
+Potentiometer
+Pin Header
+Connector
+Transformer
+Battery

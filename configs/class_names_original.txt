@@ -1,0 +1,22 @@
+PCB YOLOv8s V7 Early Stop - Class List
+=======================================================
+
+ 0. Resistor
+ 1. Capacitor
+ 2. Inductor
+ 3. Crystal / Oscillator
+ 4. LED
+ 5. Diode
+ 6. Transistor
+ 7. IC
+ 8. Regulator
+ 9. Fuse
+10. Button
+11. Switch
+12. Relay
+13. Buzzer
+14. Potentiometer
+15. Pin Header
+16. Connector
+17. Transformer
+18. Battery

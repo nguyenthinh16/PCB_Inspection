@@ -1,0 +1,5 @@
+tol_ratio,WRONG_POSITION_recall,WRONG_POSITION_precision,false_alarm_FAIL
+0.3,0.94,0.839,0.764
+0.5,0.94,0.931,0.764
+0.7,0.894,0.928,0.764
+1.0,0.63,0.907,0.764

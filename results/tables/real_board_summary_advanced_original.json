@@ -1,0 +1,9 @@
+{
+  "images_good": 20,
+  "good_PASS": 3,
+  "good_REVIEW": 0,
+  "good_FAIL": 17,
+  "good_mean_spurious_findings": 8.5,
+  "registration_ok_%": 100.0,
+  "mean_slots_PASS_of_67": 58.4
+}

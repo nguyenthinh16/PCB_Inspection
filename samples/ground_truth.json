@@ -1,0 +1,55 @@
+{
+  "01_good_mild": {
+    "injected_defect": null,
+    "ground_truth": []
+  },
+  "02_good_strong_tilt": {
+    "injected_defect": null,
+    "ground_truth": []
+  },
+  "03_missing": {
+    "injected_defect": "MISSING",
+    "ground_truth": [
+      [
+        "MISSING",
+        "R7"
+      ]
+    ]
+  },
+  "04_extra": {
+    "injected_defect": "EXTRA",
+    "ground_truth": [
+      [
+        "EXTRA",
+        null
+      ]
+    ]
+  },
+  "05_wrong_type": {
+    "injected_defect": "WRONG_TYPE",
+    "ground_truth": [
+      [
+        "WRONG_TYPE",
+        "C1"
+      ]
+    ]
+  },
+  "06_wrong_position": {
+    "injected_defect": "WRONG_POSITION",
+    "ground_truth": [
+      [
+        "WRONG_POSITION",
+        "LED1"
+      ]
+    ]
+  },
+  "07_wrong_position_strong_tilt": {
+    "injected_defect": "WRONG_POSITION",
+    "ground_truth": [
+      [
+        "WRONG_POSITION",
+        "R3"
+      ]
+    ]
+  }
+}

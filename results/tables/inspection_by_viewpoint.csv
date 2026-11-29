@@ -1,0 +1,7 @@
+mode,level,good_boards,false_alarm_FAIL,review,defective_boards,defect_flagged
+homography,medium,72,0.778,0.167,288,1.0
+homography,mild,72,0.792,0.139,288,1.0
+homography,strong,72,0.722,0.167,288,1.0
+no_alignment,medium,72,1.0,0.0,288,1.0
+no_alignment,mild,72,1.0,0.0,288,1.0
+no_alignment,strong,72,1.0,0.0,288,1.0

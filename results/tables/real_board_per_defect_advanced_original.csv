@@ -1,0 +1,5 @@
+defect,n,found,recall,boards_with_extra_findings,mean_spurious
+MISSING,8,8,1.0,5,4.5
+EXTRA,8,5,0.625,5,5.25
+WRONG_TYPE,8,5,0.625,7,6.38
+WRONG_POSITION,8,5,0.625,6,14.12
